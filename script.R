@@ -1,14 +1,3 @@
-# ==============================================================================
-# PROJET : Analyse Exploratoire de Données & Data Storytelling (A0 Poster)
-# SUJET  : De la maîtrise Tiki-Taka à la verticalité MSN : Évolution tactique
-#          du FC Barcelone en UEFA Champions League (2009–2016)
-# AUTEUR : [Ton Nom / Prénom] - 1ère année Élève-Ingénieur Statistique
-# ==============================================================================
-
-# 1. CHARGEMENT DES PACKAGES (Tidyverse & Tests Statistiques) ------------------
-# Décommenter la ligne suivante si nécessaire pour installer les packages :
-# install.packages(c("tidyverse", "ggrepel", "scales", "broom"))
-
 library(tidyverse)
 library(ggrepel)
 library(scales)
